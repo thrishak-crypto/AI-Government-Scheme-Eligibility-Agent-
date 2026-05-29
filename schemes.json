@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Women Empowerment Scheme",
+    "women_only": true,
+    "benefits": "Business and education support for women",
+    "documents": ["Aadhaar Card", "Income Certificate"]
+  },
+
+  {
+    "name": "Farmer Support Scheme",
+    "farmer": true,
+    "max_income": 500000,
+    "benefits": "Crop insurance and financial support for farmers",
+    "documents": ["Land Records", "Aadhaar Card"]
+  },
+
+  {
+    "name": "Student Scholarship Scheme",
+    "student": true,
+    "max_income": 300000,
+    "benefits": "Education scholarship for students",
+    "documents": ["Bonafide Certificate", "Income Certificate"]
+  },
+
+  {
+    "name": "Unemployed Youth Support Scheme",
+    "unemployed": true,
+    "max_age": 35,
+    "benefits": "Skill training and job support",
+    "documents": ["Aadhaar Card", "Education Certificate"]
+  },
+
+  {
+    "name": "BPL Family Assistance Scheme",
+    "bpl": true,
+    "benefits": "Financial aid for Below Poverty Line families",
+    "documents": ["BPL Card", "Aadhaar Card"]
+  },
+
+  {
+    "name": "Startup India Support Scheme",
+    "self_employed": true,
+    "max_age": 45,
+    "max_income": 1000000,
+    "benefits": "Funding and support for startups",
+    "documents": ["Business Registration", "PAN Card"]
+  },
+
+  {
+    "name": "General Health Scheme",
+    "max_age": 100,
+    "benefits": "Basic healthcare support for all citizens",
+    "documents": ["Aadhaar Card"]
+  }
+]
